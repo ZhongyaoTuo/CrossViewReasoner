@@ -1,10 +1,24 @@
 cff-version: 1.2.0
-message: "If you use this toolkit, please cite the software."
+message: "If you use CrossViewReasoner or its released tools, please cite the paper below."
 type: software
-title: "UE5 Multiview Capture"
-version: "0.1.0"
+title: "CrossViewReasoner: Data Acquisition Tools"
+version: "0.1.1"
 authors:
   - family-names: "Tuo"
     given-names: "Zhongyao"
 repository-code: "https://github.com/ZhongyaoTuo/ue5-multiview-capture"
 license: MIT
+preferred-citation:
+  type: unpublished
+  title: "CrossViewReasoner: Spatial Reasoning for Active Perception"
+  authors:
+    - family-names: "Tuo"
+      given-names: "Zhongyao"
+    - family-names: "Yao"
+      given-names: "Ruiqi"
+    - family-names: "He"
+      given-names: "Xuming"
+    - family-names: "Shi"
+      given-names: "Yujiao"
+  year: 2026
+  notes: "Manuscript"

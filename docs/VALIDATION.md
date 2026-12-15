@@ -2,6 +2,10 @@
 
 Release preparation: 2026-12-15.
 
+Version 0.1.1 updates the project documentation, citation and package metadata.
+The capture, export and test implementations are unchanged from version 0.1.0;
+the offline results recorded in `validation-result.json` apply to that code.
+
 The package includes offline tests for:
 
 - Camera-axis conversion, including a nadir view.
