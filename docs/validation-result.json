@@ -1,0 +1,24 @@
+{
+  "release": "0.1.0",
+  "date": "2026-12-15",
+  "python": "3.11.7",
+  "numpy": "1.26.4",
+  "pillow": "10.4.0",
+  "offline_tests": {
+    "passed": 11,
+    "failed": 0,
+    "command": "PYTHONPATH=src python -m unittest discover -s tests -v"
+  },
+  "python_files_syntax_checked": 10,
+  "package_build_and_isolated_install": "passed",
+  "installed_cli_plan": "passed",
+  "analytic_fixture": {
+    "views": 3,
+    "file_validation": "passed",
+    "gallery_generation": "passed",
+    "source": "analytic_fixture_not_ue"
+  },
+  "live_unreal_capture": "not_run",
+  "unreal_editor_scripts": "not_run",
+  "asset_redistribution": "no third-party assets included"
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this toolkit, please cite the software."
+type: software
+title: "UE5 Multiview Capture"
+version: "0.1.0"
+authors:
+  - family-names: "Tuo"
+    given-names: "Zhongyao"
+repository-code: "https://github.com/ZhongyaoTuo/ue5-multiview-capture"
+license: MIT

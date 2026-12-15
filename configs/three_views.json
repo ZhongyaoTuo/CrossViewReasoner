@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "coordinate_system": "simulator_ned_m",
+  "client_module": "hercules_cosysairsim",
+  "host": "127.0.0.1",
+  "port": 41451,
+  "vehicle_name": "",
+  "camera_name": "front_center",
+  "capture_depth": true,
+  "capture_segmentation": false,
+  "settle_seconds": 1.5,
+  "warmup_requests": 3,
+  "max_channel_time_delta_ms": 100,
+  "views": [
+    {"id": "ground_000", "kind": "ground", "position_ned_m": [-12, 0, -1.7], "rpy_deg": [0, 0, 0], "hfov_deg": 80},
+    {"id": "uav_000", "kind": "uav", "position_ned_m": [-15, -12, -18], "rpy_deg": [0, -40, 38.66], "hfov_deg": 70},
+    {"id": "overhead_000", "kind": "overhead", "position_ned_m": [0, 0, -35], "rpy_deg": [0, -90, 0], "hfov_deg": 60}
+  ]
+}

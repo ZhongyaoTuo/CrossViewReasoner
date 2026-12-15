@@ -1,0 +1,14 @@
+{
+  "SettingsVersion": 1.2,
+  "SimMode": "ComputerVision",
+  "ApiServerPort": 41451,
+  "Segmentation": {"MeshNamingMethod": "OwnerName"},
+  "CameraDefaults": {
+    "Gimbal": {"Stabilization": 0},
+    "CaptureSettings": [
+      {"ImageType": 0, "Width": 640, "Height": 480, "FOV_Degrees": 80},
+      {"ImageType": 1, "Width": 640, "Height": 480, "FOV_Degrees": 80},
+      {"ImageType": 5, "Width": 640, "Height": 480, "FOV_Degrees": 80}
+    ]
+  }
+}
