@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you use CrossViewReasoner or its released tools, please cite the paper below."
 type: software
-title: "CrossViewReasoner: Data Acquisition Tools"
-version: "0.1.1"
+title: "CrossViewReasoner"
+version: "0.1.2"
 authors:
   - family-names: "Tuo"
     given-names: "Zhongyao"
-repository-code: "https://github.com/ZhongyaoTuo/ue5-multiview-capture"
+repository-code: "https://github.com/ZhongyaoTuo/CrossViewReasoner"
 license: MIT
 preferred-citation:
   type: unpublished

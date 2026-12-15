@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ue5-multiview-capture"
-version = "0.1.1"
+version = "0.1.2"
 description = "Data acquisition tools for CrossViewReasoner: Spatial Reasoning for Active Perception"
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.23,<2", "Pillow>=9"]
