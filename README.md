@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/ZhongyaoTuo">Zhongyao Tuo</a>,
-  Ruiqi Yao,
+  <a href="https://scholar.google.com/citations?user=aYRPzLoAAAAJ">Ruiqi Yao</a>,
   <a href="https://faculty.sist.shanghaitech.edu.cn/faculty/hexm/index.html">Xuming He</a>,
   <a href="https://yujiaoshi.github.io/index.html">Yujiao Shi</a><sup>‡</sup>
 </p>
