@@ -1,25 +1,44 @@
 <h1 align="center">CrossViewReasoner</h1>
+
 <h3 align="center">Spatial Reasoning for Active Perception</h3>
 
 <p align="center">
-  <strong>Zhongyao Tuo · Ruiqi Yao · Xuming He · Yujiao Shi</strong><br>
+  <a href="https://github.com/ZhongyaoTuo">Zhongyao Tuo</a>,
+  Ruiqi Yao,
+  <a href="https://faculty.sist.shanghaitech.edu.cn/faculty/hexm/index.html">Xuming He</a>,
+  <a href="https://yujiaoshi.github.io/index.html">Yujiao Shi</a><sup>‡</sup>
+</p>
+
+<p align="center">
   School of Information Science and Technology<br>
   ShanghaiTech University
 </p>
 
 <p align="center">
-  <a href="#release-status"><img src="https://img.shields.io/badge/Release-Data%20acquisition%20tools-39786b" alt="Data acquisition tools available"></a>
-  <img src="https://img.shields.io/badge/Preprint-Coming%20soon-7b728f" alt="Preprint coming soon">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/Code-MIT-5577a8" alt="Code license: MIT"></a>
+  <sup>‡</sup> Corresponding author
 </p>
 
 <p align="center">
-  <a href="#overview">Overview</a> ·
-  <a href="#release-status">Release status</a> ·
-  <a href="docs/GETTING_STARTED.md">Documentation</a> ·
-  <a href="https://github.com/ZhongyaoTuo/CrossViewReasoner/releases/latest">Download</a> ·
-  <a href="#citation">Citation</a>
+  [ arXiv: coming soon ]&nbsp;
+  [ <a href="#citation">BibTeX</a> ]&nbsp;
+  [ <a href="docs/GETTING_STARTED.md">Documentation</a> ]&nbsp;
+  [ <a href="#release-status">Release status</a> ]
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/arXiv-coming%20soon-8b8b8b" alt="arXiv: coming soon">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-007ec6" alt="Code license: MIT"></a>
+  <a href="docs/GETTING_STARTED.md"><img src="https://img.shields.io/badge/python-3.10%2B-007ec6" alt="Python 3.10 or newer"></a>
+  <a href="https://github.com/ZhongyaoTuo/CrossViewReasoner/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/code-data%20acquisition-559b34" alt="Released code: data acquisition tools"></a>
+</p>
+
+This is the official repository for **CrossViewReasoner: Spatial Reasoning for
+Active Perception**. CrossViewReasoner studies how spatial reasoning across
+ground and aerial observations can guide an agent to choose where to observe
+next, with applications to **active visual localization** and **3D reconstruction**.
+
+**We are releasing the project in stages.** Data acquisition tools are currently
+available; the remaining research components are coming soon.
 
 <p align="center">
   <img src="assets/overview.png" width="100%" alt="CrossViewReasoner overview: reasoning across ground and aerial observations to guide active localization and reconstruction.">
@@ -28,18 +47,6 @@
 <p align="center">
   <em>Observe → Reason → Plan: choosing where to look next.</em>
 </p>
-
-## Overview
-
-Official project repository for **CrossViewReasoner: Spatial Reasoning for
-Active Perception**.
-
-CrossViewReasoner studies how spatial reasoning across ground and aerial
-observations can guide an agent to choose where to observe next. It transfers
-cross-view reasoning to **active visual localization** and **3D reconstruction**.
-
-> **Current release:** data acquisition tools are available. We are releasing
-> the project in stages; the remaining research components are coming soon.
 
 ## Release status
 
