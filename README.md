@@ -3,83 +3,76 @@
 <h3 align="center">Spatial Reasoning for Active Perception</h3>
 
 <p align="center">
-  <a href="https://github.com/ZhongyaoTuo">Zhongyao Tuo</a>,
-  <a href="https://scholar.google.com/citations?user=aYRPzLoAAAAJ">Ruiqi Yao</a>,
-  <a href="https://faculty.sist.shanghaitech.edu.cn/faculty/hexm/index.html">Xuming He</a>,
+  <a href="https://github.com/ZhongyaoTuo">Zhongyao Tuo</a>,&nbsp;
+  <a href="https://scholar.google.com/citations?user=aYRPzLoAAAAJ">Ruiqi Yao</a>,&nbsp;
+  <a href="https://faculty.sist.shanghaitech.edu.cn/faculty/hexm/index.html">Xuming He</a>,&nbsp;
   <a href="https://yujiaoshi.github.io/index.html">Yujiao Shi</a><sup>‡</sup>
 </p>
 
 <p align="center">
-  School of Information Science and Technology<br>
-  ShanghaiTech University
-</p>
-
-<p align="center">
+  School of Information Science and Technology, ShanghaiTech University<br>
   <sup>‡</sup> Corresponding author
 </p>
 
 <p align="center">
-  [ arXiv: coming soon ]&nbsp;
-  [ <a href="#citation">BibTeX</a> ]&nbsp;
-  [ <a href="docs/GETTING_STARTED.md">Documentation</a> ]&nbsp;
-  [ <a href="#release-status">Release status</a> ]
+  <a href="https://arxiv.org/abs/2612.28172"><b>arXiv</b></a> &nbsp;·&nbsp;
+  <a href="https://arxiv.org/pdf/2612.28172"><b>PDF</b></a> &nbsp;·&nbsp;
+  <a href="https://arxiv.org/html/2612.28172v1"><b>HTML</b></a> &nbsp;·&nbsp;
+  <a href="#citation"><b>BibTeX</b></a> &nbsp;·&nbsp;
+  <a href="#quick-start"><b>Quick start</b></a> &nbsp;·&nbsp;
+  <a href="#release-status"><b>Release status</b></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/arXiv-coming%20soon-8b8b8b" alt="arXiv: coming soon">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-007ec6" alt="Code license: MIT"></a>
-  <a href="docs/GETTING_STARTED.md"><img src="https://img.shields.io/badge/python-3.10%2B-007ec6" alt="Python 3.10 or newer"></a>
-  <a href="https://github.com/ZhongyaoTuo/CrossViewReasoner/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/code-data%20acquisition-559b34" alt="Released code: data acquisition tools"></a>
+  <a href="https://arxiv.org/abs/2612.28172"><img src="https://img.shields.io/badge/arXiv-2612.28172-B31B1B" alt="arXiv 2612.28172"></a>
+  <a href="https://github.com/ZhongyaoTuo/CrossViewReasoner/releases/latest"><img src="https://img.shields.io/badge/UE5-capture%20tools-28785C" alt="UE5 capture tools"></a>
+  <a href="docs/GETTING_STARTED.md"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB" alt="Python 3.10 or newer"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-007EC6" alt="Toolkit license MIT"></a>
 </p>
 
-This is the official repository for **CrossViewReasoner: Spatial Reasoning for
-Active Perception**. CrossViewReasoner studies how spatial reasoning across
-ground and aerial observations can guide an agent to choose where to observe
-next, with applications to **active visual localization** and **3D reconstruction**.
-
-**We are releasing the project in stages.** Data acquisition tools are currently
-available; the remaining research components are coming soon.
+**Given a ground image and an aerial view, where should an agent look next?**
+CrossViewReasoner learns to reason across viewpoints from **CrossView3D**.
+It chooses an additional view for **visual localization** or a sequence of views
+for **3D reconstruction**.
 
 <p align="center">
-  <img src="assets/overview.png" width="100%" alt="CrossViewReasoner overview: reasoning across ground and aerial observations to guide active localization and reconstruction.">
+  <a href="https://arxiv.org/html/2612.28172v1#S0.F1"><img src="assets/overview.png" width="100%" alt="CrossViewReasoner uses ground and aerial views to choose the next observation for localization or reconstruction. CrossView3D provides examples of local structures, matching objects and spatial relationships."></a>
 </p>
 
-<p align="center">
-  <em>Observe → Reason → Plan: choosing where to look next.</em>
-</p>
+This is the official repository for [**CrossViewReasoner: Spatial Reasoning for Active Perception**](https://arxiv.org/abs/2612.28172).
+The current release includes the [UE5 data collection tools](#data-acquisition-tools)
+and a [three-view demo](#quick-start) that runs without Unreal Engine.
+
+## Selected results
+
+| Experiment | Metric | Base Qwen | CrossViewReasoner |
+| :--- | :--- | ---: | ---: |
+| [Active localization](https://arxiv.org/html/2612.28172v1#S4.T2) · UAV candidate selection with AerialMegaDepth | Translation-direction error ↓ | 4.83° | **3.28°** |
+| [Campus reconstruction](https://arxiv.org/html/2612.28172v1#S4.T4) · fixed image budget | Scene coverage ↑ | 85.72% | **92.38%** |
 
 ## Release status
 
 | Component | Status |
-| :--- | :---: |
-| UE5 ground, UAV and satellite-style image acquisition | **Available** |
-| Camera metadata, depth and segmentation utilities | **Available** |
-| Selected-mesh export and data inspection tools | **Available** |
-| Dataset resources and preparation pipeline | Coming soon |
+| :--- | :--- |
+| [Paper](https://arxiv.org/abs/2612.28172) and [BibTeX](CITATION.bib) | Available |
+| [Ground, UAV and simulated overhead capture](docs/GETTING_STARTED.md) | Available |
+| [Camera metadata, depth and segmentation](docs/FORMAT.md) | Available |
+| [Selected mesh export and instance labels](docs/UNREAL_DEMO.md) | Available |
+| CrossView3D dataset and preparation tools | Coming soon |
 | Model training and inference | Coming soon |
 | Evaluation code and pretrained checkpoints | Coming soon |
-| Public preprint link | Coming soon |
 
 ## Data acquisition tools
 
-The current toolkit collects ground, UAV and simulated overhead views from
-Unreal Engine through a HERCULES/AirSim-compatible simulator. It includes RGB,
-camera metadata, optional depth and segmentation output, selected-mesh export,
-and utilities for checking and viewing the captured data.
-
-| Start here | What you will find |
-| :--- | :--- |
-| [Capture guide](docs/GETTING_STARTED.md) | Setup, example configurations and image acquisition |
-| [Meshes and labels](docs/UNREAL_DEMO.md) | Example scene creation and selected-mesh export |
-| [Data format](docs/FORMAT.md) | Camera metadata, geometry and output conventions |
-| [Validation](docs/VALIDATION.md) | Tested functionality and remaining verification |
-
-The offline example and 11 automated checks pass. Live UE capture and Editor
-export are awaiting validation.
+The toolkit collects RGB images and camera poses from a UE5 scene through a
+HERCULES/AirSim-compatible simulator. You can also request depth and segmentation
+for each view, export selected static meshes as OBJ files, and inspect the
+outputs in a local gallery.
 
 ### Quick start
 
-Run the local example with **Python 3.10+**:
+Try the three-view example with **Python 3.10+**. It uses a small synthetic
+scene of boxes and runs locally without a simulator.
 
 ```bash
 git clone https://github.com/ZhongyaoTuo/CrossViewReasoner.git
@@ -90,27 +83,35 @@ ue5-capture validate demo_output
 ue5-capture gallery demo_output
 ```
 
-Open `demo_output/index.html` to view the result. This lightweight example uses
-the included analytic box renderer and does not require Unreal Engine.
-For simulator capture, follow the [capture guide](docs/GETTING_STARTED.md#capture-from-a-simulator).
+Open `demo_output/index.html` to inspect the ground, UAV and overhead views.
+The example also produces depth arrays, instance labels and an OBJ mesh.
+
+For your own scene, follow the [simulator setup](docs/GETTING_STARTED.md#capture-from-a-simulator)
+and [mesh export guide](docs/UNREAL_DEMO.md#selected-mesh-export).
+All [11 offline tests](docs/VALIDATION.md) pass. Live UE5 capture and Editor
+export still need verification.
 
 ## Citation
 
-If you use CrossViewReasoner in your research, please cite:
+If you use CrossViewReasoner or the capture tools, please cite the [paper](https://arxiv.org/abs/2612.28172).
+
+[Download BibTeX](https://raw.githubusercontent.com/ZhongyaoTuo/CrossViewReasoner/main/CITATION.bib) · [DOI](https://doi.org/10.48550/arXiv.2612.28172)
 
 ```bibtex
-@unpublished{tuo2026crossviewreasoner,
-  title  = {CrossViewReasoner: Spatial Reasoning for Active Perception},
-  author = {Tuo, Zhongyao and Yao, Ruiqi and He, Xuming and Shi, Yujiao},
-  year   = {2026},
-  note   = {Manuscript}
+@misc{tuo2026crossviewreasoner,
+  title         = {{CrossViewReasoner}: Spatial Reasoning for Active Perception},
+  author        = {Zhongyao Tuo and Ruiqi Yao and Xuming He and Yujiao Shi},
+  year          = {2026},
+  eprint        = {2612.28172},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  doi           = {10.48550/arXiv.2612.28172},
+  url           = {https://arxiv.org/abs/2612.28172}
 }
 ```
 
-The citation will be updated with the public preprint link when available.
-
 ## License
 
-The released toolkit code and analytic example use the [MIT license](LICENSE).
-Engine, simulator and scene assets retain their own terms; see
-[third-party resources](THIRD_PARTY.md).
+The [MIT license](LICENSE) covers the toolkit code and the synthetic example.
+See [third-party resources](THIRD_PARTY.md) for the terms that apply to the
+engine, simulator and scene assets.

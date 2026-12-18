@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use CrossViewReasoner or its released tools, please cite the paper below."
+message: "If you use CrossViewReasoner or the capture tools, please cite the paper below."
 type: software
 title: "CrossViewReasoner"
 version: "0.1.2"
@@ -9,7 +9,8 @@ authors:
 repository-code: "https://github.com/ZhongyaoTuo/CrossViewReasoner"
 license: MIT
 preferred-citation:
-  type: unpublished
+  type: generic
+  status: preprint
   title: "CrossViewReasoner: Spatial Reasoning for Active Perception"
   authors:
     - family-names: "Tuo"
@@ -21,4 +22,6 @@ preferred-citation:
     - family-names: "Shi"
       given-names: "Yujiao"
   year: 2026
-  notes: "Manuscript"
+  doi: "10.48550/arXiv.2612.28172"
+  url: "https://arxiv.org/abs/2612.28172"
+  notes: "arXiv:2612.28172 [cs.CV]"
