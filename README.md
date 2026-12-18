@@ -1,4 +1,4 @@
-<h1 align="center">CrossViewReasoner Spatial Reasoning for Active Perception</h1>
+<h1 align="center">CrossViewReasoner：Spatial Reasoning for Active Perception</h1>
 
 <p align="center">
   <a href="https://github.com/ZhongyaoTuo">Zhongyao Tuo</a> ·
