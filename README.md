@@ -1,4 +1,4 @@
-<h1 align="center">CrossViewReasoner <sub>Spatial Reasoning for Active Perception</sub></h1>
+<h1 align="center">CrossViewReasoner Spatial Reasoning for Active Perception</h1>
 
 <p align="center">
   <a href="https://github.com/ZhongyaoTuo">Zhongyao Tuo</a> ·
@@ -19,10 +19,6 @@
   <a href="docs/GETTING_STARTED.md#try-the-local-example"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB" alt="Python 3.10+"></a>
   <a href="docs/GETTING_STARTED.md"><img src="https://img.shields.io/badge/UE5-capture%20tools-28785C" alt="UE5 capture tools"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-007EC6" alt="MIT license"></a>
-  <br>
-  <a href="#citation">BibTeX</a> ·
-  <a href="#downloads">Downloads</a> ·
-  <a href="docs/LOW_VRAM.md">Low-VRAM inference</a>
 </p>
 
 ---
