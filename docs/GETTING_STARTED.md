@@ -17,7 +17,10 @@ toolkit release.
 
 ## Try the local example
 
-Use Python 3.10 or newer in a separate environment:
+[Download the synthetic sample (ZIP)](https://github.com/ZhongyaoTuo/CrossViewReasoner/releases/download/v0.1.2/three-view-sample.zip),
+extract it and open `three-view-sample/index.html` in a browser.
+
+To generate the same example locally, use Python 3.10 or newer in a separate environment.
 
 ```bash
 python -m pip install -e .
@@ -101,7 +104,7 @@ docs/              format, setup and verification notes
 ```
 
 Additional simulator configurations and capture examples are coming soon.
-See the [project release status](../README.md#release-status) for other components.
+See [project downloads](../README.md#downloads) for other components.
 
 ## License
 
